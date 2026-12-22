@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upload Your Music - Katapult</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0a0a0a;color:#fff;padding:20px}
+.logo{font-size:24px;font-weight:bold}.logo span{color:#ff6b00}
+.box{max-width:520px;margin:40px auto;background:#171717;padding:28px;border-radius:16px}
+h1{margin-bottom:8px}h1 span{color:#ff6b00}
+p{color:#bbb;margin-bottom:22px}
+label{display:block;margin:16px 0 6px;font-weight:bold}
+input,select{width:100%;padding:14px;border-radius:10px;border:1px solid #333;background:#0a0a0a;color:#fff}
+button{width:100%;margin-top:24px;background:#ff6b00;color:#fff;border:0;padding:16px;border-radius:30px;font-size:17px;font-weight:bold}
+#msg{color:#7CFC00;text-align:center;margin-top:16px}
+a{color:#ff6b00}
+</style>
+</head>
+<body>
+<div class="logo">KATA<span>PULT</span></div>
+<div class="box">
+<h1>Upload Your <span>Music</span></h1>
+<p>Fill am, upload your song and cover art. Your release go enter as Pending.</p>
+<form id="form">
+<label>Artist Name</label><input required placeholder="Your artist name">
+<label>Song Title</label><input required placeholder="Song title">
+<label>Genre</label>
+<select><option>Afrobeats</option><option>Amapiano</option><option>Hip Hop</option><option>Gospel</option><option>R&B</option><option>Other</option></select>
+<label>Release Date</label><input type="date" required>
+<label>Song File (MP3 / WAV)</label><input type="file" accept="audio/*" required>
+<label>Cover Art (JPG / PNG)</label><input type="file" accept="image/*" required>
+<button>Submit Release</button>
+<div id="msg"></div>
+</form>
+<p style="margin-top:20px;text-align:center"><a href="index.html">← Back to Home</a></p>
+</div>
+<script>
+document.getElementById('form').onsubmit=e=>{e.preventDefault();document.getElementById('msg').textContent='✅ Release submitted! Status: Pending';}
+</script>
+</body>
+</html>

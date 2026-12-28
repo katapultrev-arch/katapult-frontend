@@ -30,7 +30,14 @@ a{color:#ff6b00}
 <select><option>Afrobeats</option><option>Amapiano</option><option>Hip Hop</option><option>Gospel</option><option>R&B</option><option>Other</option></select>
 <label>Release Date</label><input type="date" required>
 <label>Song File (MP3 / WAV)</label><input type="file" accept="audio/*" required>
-<label>Cover Art (JPG / PNG)</label><input type="file" accept="image/*" required>
+<label>Cover Art (JPG / PNG)</label><input type="file" accept="image/*" required><label>Choose Plan</label>
+<select id="plan" required onchange="document.getElementById('pay').style.display=this.value=='PRO'?'block':'none'">
+<option value="">Select plan</option>
+<option value="FREE">FREE - ₦0, I keep 80%</option>
+<option value="PRO">PRO - ₦20,000, I keep 100%</option>
+</select>
+<div id="pay" style="display:none;color:#ff6b00;margin-top:12px;line-height:1.6">PRO: Pay ₦20,000 to Katapult account wey we go send you after submit. No pay, no release.</div>
+<label style="font-weight:normal;line-height:1.6"><input type="checkbox" required style="width:auto"> I agree: FREE na 80% for me, 20% for Katapult. Payout quarterly from ₦10,000. Fake streams = song removed, no payout.</label>
 <button>Submit Release</button>
 <div id="msg"></div>
 </form>
